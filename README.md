@@ -34,9 +34,9 @@ Link the files directly. A pinned jsDelivr URL works from a page opened straight
 
 ```html
 <meta name="theme-color" content="#e8e3e2">
-<script src="https://cdn.jsdelivr.net/gh/furioursus/furioursus-ui@v0.5.1/dist/theme.js"></script>
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/furioursus/furioursus-ui@v0.5.1/dist/tokens.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/furioursus/furioursus-ui@v0.5.1/dist/base.css">
+<script src="https://cdn.jsdelivr.net/gh/furioursus/furioursus-ui@v0.6.0/dist/theme.js"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/furioursus/furioursus-ui@v0.6.0/dist/tokens.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/furioursus/furioursus-ui@v0.6.0/dist/base.css">
 ```
 
 ### Astro or Vite, with Tailwind v4
