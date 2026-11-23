@@ -32,9 +32,28 @@ Each color has a `role` in `src/tokens.json`, and the tests use it:
 
 `border` and `tint` are derived from `ink` with `color-mix()`, so they follow the theme automatically and never need their own dark value.
 
+## Type and spacing scales
+
+Two voices: `--font-read` (Bricolage Grotesque at weight 400, optical size automatic) for sentences, names and headings, and `--font-mono` for labels, numbers and data. `--font-display` stays the fixed optical-size-60 headline face.
+
+| Token | Size / line height | Face |
+| --- | --- | --- |
+| `--text-label` | 11/16, uppercase with `--tracking-label` | mono |
+| `--text-meta` | 12/16 | mono |
+| `--text-data` | 13/20 | mono |
+| `--text-note` | 16/24 | read |
+| `--text-read` | 18px to 21px fluid, 1.45 | read |
+| `--text-prose` | 18px to 23px fluid, 1.55 | read |
+| `--text-section` | 28/32 | read or display, weight 700 |
+
+- No size token is named `heading`: `text-heading` is already the heading color in Tailwind.
+- Spacing is a 4px scale with Tailwind's own numbers (`--spacing-1` 4px, `-2` 8, `-3` 12, `-4` 16, `-6` 24, `-8` 32, `-12` 48, `-16` 64, `-24` 96), plus `--spacing-section` (64px to 96px between page sections) and `--spacing-page` (16px to 48px side padding).
+- `--container-page` (90rem) is the widest a full page grows.
+- `--tracking-label` is 0.08em (it was 0.04em).
+
 ## Adding a token
 
-Add it only when two places need it. A value one component uses belongs in that component. Give it a `description` that says where it's used, and for a color, a `role`. Then `npm run build` and `npm test`.
+Add a one-off value only when two places need it; a value one component uses belongs in that component. The type and spacing scales below are the exception: they exist so every site draws from the same few steps, so use a step that is there before adding one. Give it a `description` that says where it's used, and for a color, a `role`. Then `npm run build` and `npm test`.
 
 ## Migrating from the old names
 

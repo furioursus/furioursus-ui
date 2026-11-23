@@ -70,7 +70,7 @@ They need the tokens and `theme.js` too, and a site installs `vue` itself. Astro
 Fonts aren't included. Each site loads its own:
 
 - **MonoLisa** (`--font-mono`) is licensed. Self-host it per site. Without it, the stack falls back to the system mono.
-- **Bricolage Grotesque** (`--font-display`) is OFL. Self-host it, from Fontsource (`@fontsource-variable/bricolage-grotesque`) or local files, never from Google's CDN, and use the variable version so `"opsz" 60` applies.
+- **Bricolage Grotesque** (`--font-display`) is OFL. Self-host it, from Fontsource (`@fontsource-variable/bricolage-grotesque`) or local files, never from Google's CDN, and use the variable version so `"opsz" 60` applies. The same font is `--font-read`, the reading face: load weights 400 to 800 and leave the optical size automatic.
 
 ## Change a token
 
