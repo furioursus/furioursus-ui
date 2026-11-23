@@ -47,7 +47,7 @@ Two voices: `--font-read` (Bricolage Grotesque at weight 400, optical size autom
 | `--text-section` | 28/32 | read or display, weight 700 |
 
 - No size token is named `heading`: `text-heading` is already the heading color in Tailwind.
-- Spacing is a 4px scale with Tailwind's own numbers (`--spacing-1` 4px, `-2` 8, `-3` 12, `-4` 16, `-6` 24, `-8` 32, `-12` 48, `-16` 64, `-24` 96), plus `--spacing-section` (64px to 96px between page sections) and `--spacing-page` (16px to 48px side padding).
+- Spacing is a 4px scale with Tailwind's own numbers (`--spacing-1` 4px, `-2` 8, `-3` 12, `-4` 16, `-6` 24, `-8` 32, `-12` 48, `-16` 64, `-24` 96), plus `--spacing-section` (64px to 96px between page sections) and `--spacing-gutter-fluid` (16px to 48px side padding for a `--container-page` layout; the fixed `--spacing-gutter` pair stays for the one-column pages).
 - `--container-page` (90rem) is the widest a full page grows.
 - `--tracking-label` is 0.08em (it was 0.04em).
 

@@ -72,7 +72,7 @@
 	--spacing-16: 4rem;
 	--spacing-24: 6rem;
 	--spacing-section: clamp(4rem, 7vw, 6rem);
-	--spacing-page: clamp(1rem, 4vw, 3rem);
+	--spacing-gutter-fluid: clamp(1rem, 4vw, 3rem);
 	--spacing-tight-1: 0.1rem;
 	--spacing-tight-4: 0.4rem;
 	--spacing-tight-6: 0.6rem;
